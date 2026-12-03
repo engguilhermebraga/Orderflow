@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "orderflow-postgres": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "--yes",
+        "@bytebase/dbhub@2.1.0",
+        "--transport",
+        "stdio"
+      ],
+      "env": {
+        "DSN": "${ORDERFLOW_MCP_DSN}"
+      },
+      "tools": [
+        "search_objects"
+      ]
+    }
+  }
+}
